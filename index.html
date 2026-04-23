@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Martin Mutai | IT Professional & Web Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <!-- ========== NAVIGATION BAR ========== -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-text">MARTIN<span class="highlight">MUTAI</span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#websites">Websites</a></li>
+                <li><a href="#why-matter">Why Websites Matter</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== HERO SECTION with VIDEO BACKGROUND ========== -->
+    <section id="home" class="hero">
+        <div class="video-container">
+            <!-- CHANGE THIS PATH to YOUR video file name -->
+            <video autoplay muted loop playsinline class="bg-video">
+                <source src="images/bg-video.mp4.mp4" type="video/mp4">
+                Your browser does not support HTML5 video.
+            </video>
+            <div class="overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="glow-text">I'm <span class="highlight">Martin Mutai</span></h1>
+            <p class="typing-text">Information Technologist | <span id="typed"></span></p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Hire Me →</a>
+                <a href="#websites" class="btn btn-secondary">View Work</a>
+            </div>
+            <div class="social-icons">
+                <a href="https://twitter.com/Its_Martin_Ke" target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://instagram.com/Martoh De prince" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="mailto:martinmutai@gmail.com"><i class="fas fa-envelope"></i></a>
+                <a href="tel:+254111824901"><i class="fas fa-phone"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== ABOUT SECTION ========== -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">About <span class="highlight">Me</span></h2>
+            <div class="about-container">
+                <div class="about-image">
+                    <!-- CHANGE THIS to your profile photo file name -->
+                    <img src="images/profile.jpg" alt="Martin Mutai">
+                </div>
+                <div class="about-content">
+                    <h3>I'm Martin Mutai, an IT Student & Aspiring Software Developer</h3>
+                    <p>I have a strong foundation in web development, database systems, and mobile app development. I specialize in building responsive websites using HTML, CSS, and JavaScript, and developing practical solutions with Java, Python, PHP, and MySQL.</p>
+                    <p>I also have experience in UI/UX design, graphic design, and data analysis using tools like Excel and Power BI. Passionate about technology and problem-solving, I help individuals and businesses create modern digital solutions, from websites and mobile apps to IT support services and data-driven insights.</p>
+                    <div class="about-info">
+                        <div><strong>📍 Location:</strong> Nyeri County, Kenya</div>
+                        <div><strong>📧 Email:</strong> martinmutai@gmail.com</div>
+                        <div><strong>📞 Phone:</strong> +254 111 824 901</div>
+                        <div><strong>🎓 University:</strong> Karatina University</div>
+                    </div>
+                    <a href="#" class="btn btn-primary">Download Resume →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SKILLS SECTION ========== -->
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <h2 class="section-title">My <span class="highlight">Skills</span></h2>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3><i class="fas fa-code"></i> Programming & Development</h3>
+                    <div class="skill-item">HTML, CSS, JavaScript</div>
+                    <div class="skill-item">Java (OOP)</div>
+                    <div class="skill-item">Python (Scripting)</div>
+                    <div class="skill-item">PHP (Basic Backend)</div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-database"></i> Database Skills</h3>
+                    <div class="skill-item">MySQL Database Design</div>
+                    <div class="skill-item">SQL Queries</div>
+                    <div class="skill-item">ER Modeling</div>
+                    <div class="skill-item">Database Management</div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-palette"></i> Design & Multimedia</h3>
+                    <div class="skill-item">Graphic Design (Photoshop)</div>
+                    <div class="skill-item">Poster & Social Media Design</div>
+                    <div class="skill-item">UI/UX Design Principles</div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-chart-line"></i> Data & Analytics</h3>
+                    <div class="skill-item">Microsoft Excel</div>
+                    <div class="skill-item">Data Visualization</div>
+                    <div class="skill-item">Power BI (Beginner)</div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-mobile-alt"></i> Mobile & App Development</h3>
+                    <div class="skill-item">Flutter (Cross-platform)</div>
+                    <div class="skill-item">Android (Beginner)</div>
+                    <div class="skill-item">Mobile UI Design</div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-globe"></i> Web Skills</h3>
+                    <div class="skill-item">Responsive Web Design</div>
+                    <div class="skill-item">GitHub Pages / Netlify</div>
+                    <div class="skill-item">Basic SEO Optimization</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SERVICES SECTION ========== -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <h2 class="section-title">What I <span class="highlight">Offer</span></h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-laptop-code"></i>
+                    <h3>Website Development</h3>
+                    <p>Modern, responsive websites for businesses, portfolios, and e-commerce.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>Mobile Apps</h3>
+                    <p>Cross-platform mobile applications using Flutter.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-headset"></i>
+                    <h3>IT Support</h3>
+                    <p>Technical support, troubleshooting, and IT consulting.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-paint-brush"></i>
+                    <h3>Graphic Design</h3>
+                    <p>Posters, social media graphics, and branding materials.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-chart-simple"></i>
+                    <h3>Data Analysis</h3>
+                    <p>Excel reports, data visualization, and insights.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-file-alt"></i>
+                    <h3>CV & Portfolio Design</h3>
+                    <p>Professional CV and portfolio design services.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== WEBSITE EXAMPLES SECTION ========== -->
+    <section id="websites" class="websites-section">
+        <div class="container">
+            <h2 class="section-title">Website <span class="highlight">Examples</span></h2>
+            <p class="section-subtitle">Different types of websites I can build for your business</p>
+            <div class="websites-grid">
+                <div class="website-card">
+                    <img src="images/business1.jpg.jpg" alt="Business Website">
+                    <h3>Business Website</h3>
+                    <p>Professional company website with services, about, and contact pages.</p>
+                    <span class="price">From KSH 15,000</span>
+                </div>
+                <div class="website-card">
+                    <img src="images/web1.jpg.jpg" alt="E-commerce Website">
+                    <h3>E-commerce Store</h3>
+                    <p>Online store with product listing, cart, and payment integration.</p>
+                    <span class="price">From KSH 25,000</span>
+                </div>
+                <div class="website-card">
+                    <img src="images/web2.jpg.jpg" alt="Portfolio Website">
+                    <h3>Portfolio Website</h3>
+                    <p>Personal portfolio to showcase your work and skills.</p>
+                    <span class="price">From KSH 10,000</span>
+                </div>
+                <div class="website-card">
+                    <img src="images/blog-site.jpg" alt="Blog Website">
+                    <h3>Blog / Magazine</h3>
+                    <p>Content-rich website for articles, news, and blogging.</p>
+                    <span class="price">From KSH 12,000</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== WHY WEBSITES MATTER SECTION ========== -->
+    <section id="why-matter" class="why-matter-section">
+        <div class="container">
+            <h2 class="section-title">Why Your Business <span class="highlight">NEEDS a Website</span></h2>
+            <div class="matter-grid">
+                <div class="matter-card">
+                    <i class="fas fa-globe-africa"></i>
+                    <h3>24/7 Global Presence</h3>
+                    <p>Your business is open 24/7, 365 days a year. Customers can find you anytime, anywhere in the world.</p>
+                </div>
+                <div class="matter-card">
+                    <i class="fas fa-people-arrows"></i>
+                    <h3>Builds Credibility</h3>
+                    <p>85% of consumers trust a business more if they have a professional website. No website = lost trust.</p>
+                </div>
+                <div class="matter-card">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>Grows Your Business</h3>
+                    <p>Businesses with websites grow 2-3x faster than those without. Reach more customers online.</p>
+                </div>
+                <div class="matter-card">
+                    <i class="fas fa-search"></i>
+                    <h3>Google Visibility</h3>
+                    <p>Customers search Google first. Without a website, you don't exist online.</p>
+                </div>
+                <div class="matter-card">
+                    <i class="fas fa-tag"></i>
+                    <h3>Showcase Products</h3>
+                    <p>Display your products, services, and portfolio 24/7 to potential customers.</p>
+                </div>
+                <div class="matter-card">
+                    <i class="fas fa-envelope-open-text"></i>
+                    <h3>Generate Leads</h3>
+                    <p>Capture customer information, get inquiries, and convert visitors into paying clients.</p>
+                </div>
+            </div>
+            <div class="cta-box">
+                <h3>Ready to Get Your Website?</h3>
+                <p>Contact me today and let's build your online presence!</p>
+                <a href="#contact" class="btn btn-primary">Get a Quote →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== GALLERY SECTION ========== -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <h2 class="section-title">My <span class="highlight">Gallery</span></h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="images/coding.jpg.jpg" alt="Coding">
+                    <div class="gallery-overlay">Web Development</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/graphic1.jpg.jpg" alt="Poster Design">
+                    <div class="gallery-overlay">Graphic Design</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/mobile-app-ui.jpg" alt="Mobile App">
+                    <div class="gallery-overlay">Mobile Apps</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/office.jpg.jpg" alt="Office Setup">
+                    <div class="gallery-overlay">Office Setup</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/business2.jpg.jpg" alt="Project Sample">
+                    <div class="gallery-overlay">Client Projects</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/coding-desk.jpg" alt="Coding Desk">
+                    <div class="gallery-overlay">My Workspace</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Call Me</h4>
+                            <p>+254 111 824 901</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email Me</h4>
+                            <p>martinmutai@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fab fa-twitter"></i>
+                        <div>
+                            <h4>Twitter</h4>
+                            <p>@Its_Martin_Ke</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fab fa-instagram"></i>
+                        <div>
+                            <h4>Instagram</h4>
+                            <p>@Martoh De prince</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <input type="text" placeholder="Phone Number">
+                    <select>
+                        <option>Website Development</option>
+                        <option>Mobile App</option>
+                        <option>Graphic Design</option>
+                        <option>IT Support</option>
+                        <option>Other Service</option>
+                    </select>
+                    <textarea rows="5" placeholder="Tell me about your project..." required></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message →</button>
+                    <p id="formStatus"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Martin Mutai | Information Technologist | Karatina University</p>
+            <div class="footer-social">
+                <a href="https://twitter.com/Its_Martin_Ke"><i class="fab fa-twitter"></i></a>
+                <a href="https://instagram.com/Martoh De prince"><i class="fab fa-instagram"></i></a>
+                <a href="mailto:martinmutai@gmail.com"><i class="fas fa-envelope"></i></a>
+                <a href="tel:+254111824901"><i class="fas fa-phone"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
